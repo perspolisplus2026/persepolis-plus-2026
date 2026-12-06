@@ -1,8 +1,18 @@
 {
-  "updated_at": "2026-12-06T17:28:09.988811+00:00",
+  "updated_at": "2026-12-06T23:33:49.030545+00:00",
   "sources": 3,
   "failed_sources": [],
   "news": [
+    {
+      "title": "واکنش تاج به خطر لغو مجوز حرفه ای پرسپولیس",
+      "url": "https://perspolisnews.ir/%d9%88%d8%a7%da%a9%d9%86%d8%b4-%d8%aa%d8%a7%d8%ac-%d8%a8%d9%87-%d8%ae%d8%b7%d8%b1-%d9%84%d8%ba%d9%88-%d9%85%d8%ac%d9%88%d8%b2-%d8%ad%d8%b1%d9%81%d9%87-%d8%a7%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84/",
+      "source": "پرسپولیس نیوز"
+    },
+    {
+      "title": "مدافع پرسپولیس در مسیر بازگشت به تیم",
+      "url": "https://perspolisnews.ir/%d9%85%d8%af%d8%a7%d9%81%d8%b9-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%af%d8%b1-%d9%85%d8%b3%db%8c%d8%b1-%d8%a8%d8%a7%d8%b2%da%af%d8%b4%d8%aa-%d8%a8%d9%87-%d8%aa%db%8c%d9%85/",
+      "source": "پرسپولیس نیوز"
+    },
     {
       "title": "واکنش معاون حقوقی درویش به تهدید AFC علیه پرسپولیس",
       "url": "https://perspolisnews.ir/%d9%88%d8%a7%da%a9%d9%86%d8%b4-%d9%85%d8%b9%d8%a7%d9%88%d9%86-%d8%ad%d9%82%d9%88%d9%82%db%8c-%d8%af%d8%b1%d9%88%db%8c%d8%b4-%d8%a8%d9%87-%d8%aa%d9%87%d8%af%db%8c%d8%af-afc-%d8%b9%d9%84%db%8c%d9%87/",
@@ -29,21 +39,6 @@
       "source": "پرسپولیس نیوز"
     },
     {
-      "title": "پیام جدید تارتار به هواداران پرسپولیس +عکس",
-      "url": "https://perspolisnews.ir/%d9%be%db%8c%d8%a7%d9%85-%d8%ac%d8%af%db%8c%d8%af-%d8%aa%d8%a7%d8%b1%d8%aa%d8%a7%d8%b1-%d8%a8%d9%87-%d9%87%d9%88%d8%a7%d8%af%d8%a7%d8%b1%d8%a7%d9%86-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "واکنش دپارتمان داوری به اعتراض سپاهان علیه پرسپولیس",
-      "url": "https://perspolisnews.ir/%d9%88%d8%a7%da%a9%d9%86%d8%b4-%d8%af%d9%be%d8%a7%d8%b1%d8%aa%d9%85%d8%a7%d9%86-%d8%af%d8%a7%d9%88%d8%b1%db%8c-%d8%a8%d9%87-%d8%a7%d8%b9%d8%aa%d8%b1%d8%a7%d8%b6-%d8%b3%d9%be%d8%a7%d9%87%d8%a7%d9%86/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "حسینی مقابل پرسپولیس ده تایی شد",
-      "url": "https://perspolisnews.ir/%d8%ad%d8%b3%db%8c%d9%86%db%8c-%d9%85%d9%82%d8%a7%d8%a8%d9%84-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%af%d9%87-%d8%aa%d8%a7%db%8c%db%8c-%d8%b4%d8%af/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
       "title": "تاریخچه پرسپولیس",
       "url": "https://perspolisnews.ir/%da%a9%d8%a7%d9%85%d9%84-%d8%aa%d8%b1%db%8c%d9%86-%d8%aa%d8%a7%d8%b1%db%8c%d8%ae%da%86%d9%87-%d8%a8%d8%a7%d8%b4%da%af%d8%a7%d9%87-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3/",
       "source": "پرسپولیس نیوز"
@@ -51,6 +46,11 @@
     {
       "title": "برنامه بازی‌های پرسپولیس",
       "url": "https://perspolisnews.ir/team/%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3/",
+      "source": "پرسپولیس نیوز"
+    },
+    {
+      "title": "واکنش دپارتمان داوری به اعتراض سپاهان علیه پرسپولیس",
+      "url": "https://perspolisnews.ir/%d9%88%d8%a7%da%a9%d9%86%d8%b4-%d8%af%d9%be%d8%a7%d8%b1%d8%aa%d9%85%d8%a7%d9%86-%d8%af%d8%a7%d9%88%d8%b1%db%8c-%d8%a8%d9%87-%d8%a7%d8%b9%d8%aa%d8%b1%d8%a7%d8%b6-%d8%b3%d9%be%d8%a7%d9%87%d8%a7%d9%86/",
       "source": "پرسپولیس نیوز"
     },
     {
@@ -69,13 +69,13 @@
       "source": "پرسپولیس نیوز"
     },
     {
-      "title": "گولسیانی: ایران جایگاه ویژه‌ای در قلبم دارد؛ دو شب به‌یادماندنی با پرسپولیس را فراموش نمی‌کنم",
-      "url": "https://perspolisnews.ir/%da%af%d9%88%d9%84%d8%b3%db%8c%d8%a7%d9%86%db%8c-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%ac%d8%a7%db%8c%da%af%d8%a7%d9%87-%d9%88%db%8c%da%98%d9%87%d8%a7%db%8c-%d8%af%d8%b1-%d9%82%d9%84%d8%a8/",
+      "title": "پیام جدید تارتار به هواداران پرسپولیس +عکس",
+      "url": "https://perspolisnews.ir/%d9%be%db%8c%d8%a7%d9%85-%d8%ac%d8%af%db%8c%d8%af-%d8%aa%d8%a7%d8%b1%d8%aa%d8%a7%d8%b1-%d8%a8%d9%87-%d9%87%d9%88%d8%a7%d8%af%d8%a7%d8%b1%d8%a7%d9%86-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3/",
       "source": "پرسپولیس نیوز"
     },
     {
-      "title": "تمام رکوردهای برد پرگل پرسپولیس مقابل سپاهان",
-      "url": "https://perspolisnews.ir/%d8%aa%d9%85%d8%a7%d9%85-%d8%b1%da%a9%d9%88%d8%b1%d8%af%d9%87%d8%a7%db%8c-%d8%a8%d8%b1%d8%af-%d9%be%d8%b1%da%af%d9%84-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d9%85%d9%82%d8%a7%d8%a8%d9%84/",
+      "title": "حسینی مقابل پرسپولیس ده تایی شد",
+      "url": "https://perspolisnews.ir/%d8%ad%d8%b3%db%8c%d9%86%db%8c-%d9%85%d9%82%d8%a7%d8%a8%d9%84-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%af%d9%87-%d8%aa%d8%a7%db%8c%db%8c-%d8%b4%d8%af/",
       "source": "پرسپولیس نیوز"
     },
     {
