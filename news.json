@@ -1,8 +1,28 @@
 {
-  "updated_at": "2026-12-08T05:18:25.519956+00:00",
+  "updated_at": "2026-12-08T17:00:14.071679+00:00",
   "sources": 3,
   "failed_sources": [],
   "news": [
+    {
+      "title": "بازیکنان خارجی پرسپولیس از ایران رفتند؛ مربیان ماندند",
+      "url": "https://perspolisnews.ir/%d8%a8%d8%a7%d8%b2%db%8c%da%a9%d9%86%d8%a7%d9%86-%d8%ae%d8%a7%d8%b1%d8%ac%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a7%d8%b2-%d8%a7%db%8c%d8%b1%d8%a7%d9%86-%d8%b1%d9%81%d8%aa%d9%86/",
+      "source": "پرسپولیس نیوز"
+    },
+    {
+      "title": "رقابت پرسپولیس و بارسا بر سر مدافع پیکان",
+      "url": "https://perspolisnews.ir/%d8%b1%d9%82%d8%a7%d8%a8%d8%aa-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d9%88-%d8%a8%d8%a7%d8%b1%d8%b3%d8%a7-%d8%a8%d8%b1-%d8%b3%d8%b1-%d9%85%d8%af%d8%a7%d9%81%d8%b9-%d9%be%db%8c%da%a9%d8%a7/",
+      "source": "پرسپولیس نیوز"
+    },
+    {
+      "title": "بازگشا: حساب‌های بسته پرسپولیس به زودی باز می‌شود / قرارداد ما با باکیچ مشکلی ندارد",
+      "url": "https://perspolisnews.ir/%d8%a8%d8%a7%d8%b2%da%af%d8%b4%d8%a7-%d8%ad%d8%b3%d8%a7%d8%a8%d9%87%d8%a7%db%8c-%d8%a8%d8%b3%d8%aa%d9%87-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d9%87-%d8%b2%d9%88%d8%af/",
+      "source": "پرسپولیس نیوز"
+    },
+    {
+      "title": "برمک: پرسپولیس با تارتار قهرمان می‌شود/ برخی صفحه‌های مجازی دنبال جوسازی هستند",
+      "url": "https://perspolisnews.ir/%d8%a8%d8%b1%d9%85%da%a9-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d8%a7-%d8%aa%d8%a7%d8%b1%d8%aa%d8%a7%d8%b1-%d9%82%d9%87%d8%b1%d9%85%d8%a7%d9%86-%d9%85%db%8c%d8%b4%d9%88/",
+      "source": "پرسپولیس نیوز"
+    },
     {
       "title": "مایلی کهن: شنیده بودم اگر پرسپولیس می‌باخت، تارتار برکنار می‌شد/ هالند هم مثل علیپور موقعیت خراب می‌کند",
       "url": "https://perspolisnews.ir/%d9%85%d8%a7%db%8c%d9%84%db%8c-%da%a9%d9%87%d9%86-%d8%b4%d9%86%db%8c%d8%af%d9%87-%d8%a8%d9%88%d8%af%d9%85-%d8%a7%da%af%d8%b1-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d9%85%db%8c/",
@@ -11,21 +31,6 @@
     {
       "title": "ابراهیمی: بردن سپاهان پایان مشکلات پرسپولیس نیست / این برد شروع خوبی است",
       "url": "https://perspolisnews.ir/%d8%a7%d8%a8%d8%b1%d8%a7%d9%87%db%8c%d9%85%db%8c-%d8%a8%d8%b1%d8%af%d9%86-%d8%b3%d9%be%d8%a7%d9%87%d8%a7%d9%86-%d9%be%d8%a7%db%8c%d8%a7%d9%86-%d9%85%d8%b4%da%a9%d9%84%d8%a7%d8%aa-%d9%be%d8%b1%d8%b3/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "نامه مهم پرسپولیس به AFC برای پس گرفتن شکایت",
-      "url": "https://perspolisnews.ir/%d9%86%d8%a7%d9%85%d9%87-%d9%85%d9%87%d9%85-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d9%87-afc-%d8%a8%d8%b1%d8%a7%db%8c-%d9%be%d8%b3-%da%af%d8%b1%d9%81%d8%aa%d9%86-%d8%b4%da%a9%d8%a7/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "پرسپولیس به دنبال تکمیل مدارک؛ پیشنهاد اعزام یک تیم ایرانی به AFC",
-      "url": "https://perspolisnews.ir/%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d9%87-%d8%af%d9%86%d8%a8%d8%a7%d9%84-%d8%aa%da%a9%d9%85%db%8c%d9%84-%d9%85%d8%af%d8%a7%d8%b1%da%a9%d8%9b-%d9%be%db%8c%d8%b4%d9%86%d9%87%d8%a7/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "پرسپولیس بازیکن سابق استقلال را محکوم کرد",
-      "url": "https://perspolisnews.ir/%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d8%a7%d8%b2%db%8c%da%a9%d9%86-%d8%b3%d8%a7%d8%a8%d9%82-%d8%a7%d8%b3%d8%aa%d9%82%d9%84%d8%a7%d9%84-%d8%b1%d8%a7-%d9%85%d8%ad%da%a9%d9%88%d9%85/",
       "source": "پرسپولیس نیوز"
     },
     {
@@ -39,6 +44,11 @@
       "source": "پرسپولیس نیوز"
     },
     {
+      "title": "نامه مهم پرسپولیس به AFC برای پس گرفتن شکایت",
+      "url": "https://perspolisnews.ir/%d9%86%d8%a7%d9%85%d9%87-%d9%85%d9%87%d9%85-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d9%87-afc-%d8%a8%d8%b1%d8%a7%db%8c-%d9%be%d8%b3-%da%af%d8%b1%d9%81%d8%aa%d9%86-%d8%b4%da%a9%d8%a7/",
+      "source": "پرسپولیس نیوز"
+    },
+    {
       "title": "ژوزه موریرا رسما به پرسپولیس پیوست",
       "url": "https://perspolisnews.ir/%da%98%d9%88%d8%b2%d9%87-%d9%85%d9%88%d8%b1%db%8c%d8%b1%d8%a7-%d8%b1%d8%b3%d9%85%d8%a7-%d8%a8%d9%87-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d9%be%db%8c%d9%88%d8%b3%d8%aa/",
       "source": "پرسپولیس نیوز"
@@ -49,18 +59,8 @@
       "source": "پرسپولیس نیوز"
     },
     {
-      "title": "واکنش دپارتمان داوری به اعتراض سپاهان علیه پرسپولیس",
-      "url": "https://perspolisnews.ir/%d9%88%d8%a7%da%a9%d9%86%d8%b4-%d8%af%d9%be%d8%a7%d8%b1%d8%aa%d9%85%d8%a7%d9%86-%d8%af%d8%a7%d9%88%d8%b1%db%8c-%d8%a8%d9%87-%d8%a7%d8%b9%d8%aa%d8%b1%d8%a7%d8%b6-%d8%b3%d9%be%d8%a7%d9%87%d8%a7%d9%86/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "خبر تلخ برای پرسپولیس بعد از برد شیرین",
-      "url": "https://perspolisnews.ir/%d8%ae%d8%a8%d8%b1-%d8%aa%d9%84%d8%ae-%d8%a8%d8%b1%d8%a7%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d8%b9%d8%af-%d8%a7%d8%b2-%d8%a8%d8%b1%d8%af-%d8%b4%db%8c%d8%b1%db%8c%d9%86/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "واکنش تاج به خطر لغو مجوز حرفه ای پرسپولیس",
-      "url": "https://perspolisnews.ir/%d9%88%d8%a7%da%a9%d9%86%d8%b4-%d8%aa%d8%a7%d8%ac-%d8%a8%d9%87-%d8%ae%d8%b7%d8%b1-%d9%84%d8%ba%d9%88-%d9%85%d8%ac%d9%88%d8%b2-%d8%ad%d8%b1%d9%81%d9%87-%d8%a7%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84/",
+      "title": "پرسپولیس به دنبال تکمیل مدارک؛ پیشنهاد اعزام یک تیم ایرانی به AFC",
+      "url": "https://perspolisnews.ir/%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d9%87-%d8%af%d9%86%d8%a8%d8%a7%d9%84-%d8%aa%da%a9%d9%85%db%8c%d9%84-%d9%85%d8%af%d8%a7%d8%b1%da%a9%d8%9b-%d9%be%db%8c%d8%b4%d9%86%d9%87%d8%a7/",
       "source": "پرسپولیس نیوز"
     },
     {
@@ -79,8 +79,13 @@
       "source": "پرسپولیس نیوز"
     },
     {
-      "title": "حلقه گمشده پرسپولیس پیدا شد؛ جانشین ترابی اینجاست",
-      "url": "https://arteshesorkh.com/post/%D8%AD%D9%84%D9%82%D9%87-%DA%AF%D9%85%D8%B4%D8%AF%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%BE%DB%8C%D8%AF%D8%A7-%D8%B4%D8%AF%D8%9B-%D8%AC%D8%A7%D9%86%D8%B4%DB%8C%D9%86-%D8%AA%D8%B1%D8%A7%D8%A8%DB%8C-%D8%A7%DB%8C%D9%86%D8%AC%D8%A7%D8%B3%D8%AA",
+      "title": "آمار محشر ستاره پرسپولیس، در حد لالیگا",
+      "url": "https://arteshesorkh.com/post/%D8%A2%D9%85%D8%A7%D8%B1-%D9%85%D8%AD%D8%B4%D8%B1-%D8%B3%D8%AA%D8%A7%D8%B1%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3%D8%8C-%D8%AF%D8%B1-%D8%AD%D8%AF-%D9%84%D8%A7%D9%84%DB%8C%DA%AF%D8%A7",
+      "source": "ارتش سرخ"
+    },
+    {
+      "title": "زارعی: امکان لغو مجوز پرسپولیس وجود دارد",
+      "url": "https://arteshesorkh.com/post/%D8%B2%D8%A7%D8%B1%D8%B9%DB%8C--%D8%A7%D9%85%DA%A9%D8%A7%D9%86-%D9%84%D8%BA%D9%88-%D9%85%D8%AC%D9%88%D8%B2-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%88%D8%AC%D9%88%D8%AF-%D8%AF%D8%A7%D8%B1%D8%AF",
       "source": "ارتش سرخ"
     },
     {
@@ -96,11 +101,6 @@
     {
       "title": "نامه مهم پرسپولیس به AFC",
       "url": "https://arteshesorkh.com/post/%D9%86%D8%A7%D9%85%D9%87-%D9%85%D9%87%D9%85-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D9%87-AFC",
-      "source": "ارتش سرخ"
-    },
-    {
-      "title": "آمار جالب سرمربی پرسپولیس برابر مدعیان!",
-      "url": "https://arteshesorkh.com/post/%D8%A2%D9%85%D8%A7%D8%B1-%D8%AC%D8%A7%D9%84%D8%A8-%D8%B3%D8%B1%D9%85%D8%B1%D8%A8%DB%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%B1%D8%A7%D8%A8%D8%B1-%D9%85%D8%AF%D8%B9%DB%8C%D8%A7%D9%86-",
       "source": "ارتش سرخ"
     },
     {
@@ -144,18 +144,13 @@
       "source": "ارتش سرخ"
     },
     {
-      "title": "سرخپوشان در تهران و نوشهر به میدان می‌روند",
-      "url": "https://fc-perspolis.com/42164-%d8%b3%d8%b1%d8%ae%d9%be%d9%88%d8%b4%d8%a7%d9%86-%d8%af%d8%b1-%d8%aa%d9%87%d8%b1%d8%a7%d9%86-%d9%88-%d9%86%d9%88%d8%b4%d9%87%d8%b1-%d8%a8%d9%87-%d9%85%db%8c%d8%af%d8%a7%d9%86-%d9%85%db%8c/",
+      "title": "برگزاری جلسه هم‌اندیشی آکادمی پرسپولیس",
+      "url": "https://fc-perspolis.com/42176-%d8%a8%d8%b1%da%af%d8%b2%d8%a7%d8%b1%db%8c-%d8%ac%d9%84%d8%b3%d9%87-%d9%87%d9%85%d8%a7%d9%86%d8%af%db%8c%d8%b4%db%8c-%d8%a2%da%a9%d8%a7%d8%af%d9%85%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84/",
       "source": "باشگاه پرسپولیس"
     },
     {
-      "title": "جمعه ساعت 14؛ پرسپولیس میهمان آوا تهران",
-      "url": "https://fc-perspolis.com/42159-%d8%ac%d9%85%d8%b9%d9%87-%d8%b3%d8%a7%d8%b9%d8%aa-14%d8%9b-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d9%85%db%8c%d9%87%d9%85%d8%a7%d9%86-%d8%a2%d9%88%d8%a7-%d8%aa%d9%87%d8%b1%d8%a7%d9%86/",
-      "source": "باشگاه پرسپولیس"
-    },
-    {
-      "title": "«ژوزه موریرا» به کادر فنی پرسپولیس پیوست",
-      "url": "https://fc-perspolis.com/42153-%da%98%d9%88%d8%b2%d9%87-%d9%85%d9%88%d8%b1%db%8c%d8%b1%d8%a7-%d8%a8%d9%87-%da%a9%d8%a7%d8%af%d8%b1-%d9%81%d9%86%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d9%be%db%8c%d9%88/",
+      "title": "جمعه ساعت 16؛ پرسپولیس میهمان ملل اردبیل",
+      "url": "https://fc-perspolis.com/42167-%d8%ac%d9%85%d8%b9%d9%87-%d8%b3%d8%a7%d8%b9%d8%aa-16%d8%9b-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d9%85%db%8c%d9%87%d9%85%d8%a7%d9%86-%d9%85%d9%84%d9%84-%d8%a7%d8%b1%d8%af%d8%a8%db%8c%d9%84/",
       "source": "باشگاه پرسپولیس"
     },
     {
