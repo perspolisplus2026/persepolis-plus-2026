@@ -1,10 +1,15 @@
 {
-  "updated_at": "2026-12-07T16:20:46.949830+00:00",
+  "updated_at": "2026-12-08T05:18:25.519956+00:00",
   "sources": 3,
   "failed_sources": [],
   "news": [
     {
-      "title": "ابراهیمی: بردن سپاهان پایان مشکلات پرسپولیس نیست؛",
+      "title": "مایلی کهن: شنیده بودم اگر پرسپولیس می‌باخت، تارتار برکنار می‌شد/ هالند هم مثل علیپور موقعیت خراب می‌کند",
+      "url": "https://perspolisnews.ir/%d9%85%d8%a7%db%8c%d9%84%db%8c-%da%a9%d9%87%d9%86-%d8%b4%d9%86%db%8c%d8%af%d9%87-%d8%a8%d9%88%d8%af%d9%85-%d8%a7%da%af%d8%b1-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d9%85%db%8c/",
+      "source": "پرسپولیس نیوز"
+    },
+    {
+      "title": "ابراهیمی: بردن سپاهان پایان مشکلات پرسپولیس نیست / این برد شروع خوبی است",
       "url": "https://perspolisnews.ir/%d8%a7%d8%a8%d8%b1%d8%a7%d9%87%db%8c%d9%85%db%8c-%d8%a8%d8%b1%d8%af%d9%86-%d8%b3%d9%be%d8%a7%d9%87%d8%a7%d9%86-%d9%be%d8%a7%db%8c%d8%a7%d9%86-%d9%85%d8%b4%da%a9%d9%84%d8%a7%d8%aa-%d9%be%d8%b1%d8%b3/",
       "source": "پرسپولیس نیوز"
     },
@@ -21,11 +26,6 @@
     {
       "title": "پرسپولیس بازیکن سابق استقلال را محکوم کرد",
       "url": "https://perspolisnews.ir/%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d8%a7%d8%b2%db%8c%da%a9%d9%86-%d8%b3%d8%a7%d8%a8%d9%82-%d8%a7%d8%b3%d8%aa%d9%82%d9%84%d8%a7%d9%84-%d8%b1%d8%a7-%d9%85%d8%ad%da%a9%d9%88%d9%85/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "واکنش تاج به خطر لغو مجوز حرفه ای پرسپولیس",
-      "url": "https://perspolisnews.ir/%d9%88%d8%a7%da%a9%d9%86%d8%b4-%d8%aa%d8%a7%d8%ac-%d8%a8%d9%87-%d8%ae%d8%b7%d8%b1-%d9%84%d8%ba%d9%88-%d9%85%d8%ac%d9%88%d8%b2-%d8%ad%d8%b1%d9%81%d9%87-%d8%a7%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84/",
       "source": "پرسپولیس نیوز"
     },
     {
@@ -59,13 +59,8 @@
       "source": "پرسپولیس نیوز"
     },
     {
-      "title": "مدافع پرسپولیس در مسیر بازگشت به تیم",
-      "url": "https://perspolisnews.ir/%d9%85%d8%af%d8%a7%d9%81%d8%b9-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%af%d8%b1-%d9%85%d8%b3%db%8c%d8%b1-%d8%a8%d8%a7%d8%b2%da%af%d8%b4%d8%aa-%d8%a8%d9%87-%d8%aa%db%8c%d9%85/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "واکنش معاون حقوقی درویش به تهدید AFC علیه پرسپولیس",
-      "url": "https://perspolisnews.ir/%d9%88%d8%a7%da%a9%d9%86%d8%b4-%d9%85%d8%b9%d8%a7%d9%88%d9%86-%d8%ad%d9%82%d9%88%d9%82%db%8c-%d8%af%d8%b1%d9%88%db%8c%d8%b4-%d8%a8%d9%87-%d8%aa%d9%87%d8%af%db%8c%d8%af-afc-%d8%b9%d9%84%db%8c%d9%87/",
+      "title": "واکنش تاج به خطر لغو مجوز حرفه ای پرسپولیس",
+      "url": "https://perspolisnews.ir/%d9%88%d8%a7%da%a9%d9%86%d8%b4-%d8%aa%d8%a7%d8%ac-%d8%a8%d9%87-%d8%ae%d8%b7%d8%b1-%d9%84%d8%ba%d9%88-%d9%85%d8%ac%d9%88%d8%b2-%d8%ad%d8%b1%d9%81%d9%87-%d8%a7%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84/",
       "source": "پرسپولیس نیوز"
     },
     {
@@ -79,8 +74,18 @@
       "source": "پرسپولیس نیوز"
     },
     {
+      "title": "حسینی دروازه‌بان محبوب پرسپولیس",
+      "url": "https://perspolisnews.ir/%d8%ad%d8%b3%db%8c%d9%86%db%8c-%d8%af%d8%b1%d9%88%d8%a7%d8%b2%d9%87%d8%a8%d8%a7%d9%86-%d9%85%d8%ad%d8%a8%d9%88%d8%a8-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3/",
+      "source": "پرسپولیس نیوز"
+    },
+    {
       "title": "حلقه گمشده پرسپولیس پیدا شد؛ جانشین ترابی اینجاست",
       "url": "https://arteshesorkh.com/post/%D8%AD%D9%84%D9%82%D9%87-%DA%AF%D9%85%D8%B4%D8%AF%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%BE%DB%8C%D8%AF%D8%A7-%D8%B4%D8%AF%D8%9B-%D8%AC%D8%A7%D9%86%D8%B4%DB%8C%D9%86-%D8%AA%D8%B1%D8%A7%D8%A8%DB%8C-%D8%A7%DB%8C%D9%86%D8%AC%D8%A7%D8%B3%D8%AA",
+      "source": "ارتش سرخ"
+    },
+    {
+      "title": "اورونوف: می‌خواستم در پرسپولیس بمانم اما بعید است!",
+      "url": "https://arteshesorkh.com/post/%D8%A7%D9%88%D8%B1%D9%88%D9%86%D9%88%D9%81--%D9%85%DB%8C-%D8%AE%D9%88%D8%A7%D8%B3%D8%AA%D9%85-%D8%AF%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D9%85%D8%A7%D9%86%D9%85-%D8%A7%D9%85%D8%A7-%D8%A8%D8%B9%DB%8C%D8%AF-%D8%A7%D8%B3%D8%AA-",
       "source": "ارتش سرخ"
     },
     {
