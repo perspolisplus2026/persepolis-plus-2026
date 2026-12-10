@@ -1,36 +1,53 @@
 {
-  "updated_at": "2026-12-10T05:52:18.541694+00:00",
+  "updated_at": "2026-12-10T21:57:51.935181+00:00",
   "sources": 3,
-  "failed_sources": [],
+  "failed_sources": [
+    "باشگاه پرسپولیس"
+  ],
   "news": [
+    {
+      "title": "خطر بالای سر ورزشگاه‌های پرسپولیس",
+      "url": "https://perspolisnews.ir/%d8%ae%d8%b7%d8%b1-%d8%a8%d8%a7%d9%84%d8%a7%db%8c-%d8%b3%d8%b1-%d9%88%d8%b1%d8%b2%d8%b4%da%af%d8%a7%d9%87%d9%87%d8%a7%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3/",
+      "source": "پرسپولیس نیوز"
+    },
+    {
+      "title": "مهاجم پرسپولیس به تهران برنگشت",
+      "url": "https://perspolisnews.ir/%d9%85%d9%87%d8%a7%d8%ac%d9%85-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d9%87-%d8%aa%d9%87%d8%b1%d8%a7%d9%86-%d8%a8%d8%b1%d9%86%da%af%d8%b4%d8%aa/",
+      "source": "پرسپولیس نیوز"
+    },
+    {
+      "title": "گزارش تصویری: تمرین پرسپولیس با بازگشت اورونوف و سرگیف",
+      "url": "https://perspolisnews.ir/%da%af%d8%b2%d8%a7%d8%b1%d8%b4-%d8%aa%d8%b5%d9%88%db%8c%d8%b1%db%8c-%d8%aa%d9%85%d8%b1%db%8c%d9%86-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d8%a7-%d8%a8%d8%a7%d8%b2%da%af%d8%b4%d8%aa-6/",
+      "source": "پرسپولیس نیوز"
+    },
+    {
+      "title": "بازی دوستانه پرسپولیس با تیم ملی امید",
+      "url": "https://perspolisnews.ir/%d8%a8%d8%a7%d8%b2%db%8c-%d8%af%d9%88%d8%b3%d8%aa%d8%a7%d9%86%d9%87-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d8%a7-%d8%aa%db%8c%d9%85-%d9%85%d9%84%db%8c-%d8%a7%d9%85%db%8c%d8%af/",
+      "source": "پرسپولیس نیوز"
+    },
+    {
+      "title": "خارجی‌های پرسپولیس برگشتند",
+      "url": "https://perspolisnews.ir/%d8%ae%d8%a7%d8%b1%d8%ac%db%8c%d9%87%d8%a7%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d8%b1%da%af%d8%b4%d8%aa%d9%86%d8%af/",
+      "source": "پرسپولیس نیوز"
+    },
+    {
+      "title": "اعتراف مدیرعامل سپاهان: مسئولان پرسپولیس برای کاهش تنش تلاش کردند",
+      "url": "https://perspolisnews.ir/%d8%a7%d8%b9%d8%aa%d8%b1%d8%a7%d9%81-%d9%85%d8%af%db%8c%d8%b1%d8%b9%d8%a7%d9%85%d9%84-%d8%b3%d9%be%d8%a7%d9%87%d8%a7%d9%86-%d9%85%d8%b3%d8%a6%d9%88%d9%84%d8%a7%d9%86-%d9%be%d8%b1%d8%b3%d9%be%d9%88/",
+      "source": "پرسپولیس نیوز"
+    },
+    {
+      "title": "شرط قهرمانی پرسپولیس در لیگ برتر؛ عواملی که باعث پیروزی بر سپاهان شد",
+      "url": "https://perspolisnews.ir/%d8%b4%d8%b1%d8%b7-%d9%82%d9%87%d8%b1%d9%85%d8%a7%d9%86%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%af%d8%b1-%d9%84%db%8c%da%af-%d8%a8%d8%b1%d8%aa%d8%b1%d8%9b-%d8%b9%d9%88%d8%a7%d9%85/",
+      "source": "پرسپولیس نیوز"
+    },
+    {
+      "title": "چراغ سبز پرسپولیس به اورونوف",
+      "url": "https://perspolisnews.ir/%da%86%d8%b1%d8%a7%d8%ba-%d8%b3%d8%a8%d8%b2-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d9%87-%d8%a7%d9%88%d8%b1%d9%88%d9%86%d9%88%d9%81/",
+      "source": "پرسپولیس نیوز"
+    },
     {
       "title": "پرسپولیس بالاتر از استقلال؛ چهارمین باشگاه محبوب آسیا شد",
       "url": "https://perspolisnews.ir/%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d8%a7%d9%84%d8%a7%d8%aa%d8%b1-%d8%a7%d8%b2-%d8%a7%d8%b3%d8%aa%d9%82%d9%84%d8%a7%d9%84%d8%9b-%da%86%d9%87%d8%a7%d8%b1%d9%85%db%8c%d9%86-%d8%a8/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "گزارش تصویری: تمرین پرسپولیس با حضور مربی جدید پرتغالی",
-      "url": "https://perspolisnews.ir/%da%af%d8%b2%d8%a7%d8%b1%d8%b4-%d8%aa%d8%b5%d9%88%db%8c%d8%b1%db%8c-%d8%aa%d9%85%d8%b1%db%8c%d9%86-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d8%a7-%d8%ad%d8%b6%d9%88%d8%b1-%d9%85%d8%b1/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "پرسپولیس باز هم مهاجم خارجی می گیرد؟/ مدیر برنامه بیفوما گزینه رو کرد",
-      "url": "https://perspolisnews.ir/%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d8%a7%d8%b2-%d9%87%d9%85-%d9%85%d9%87%d8%a7%d8%ac%d9%85-%d8%ae%d8%a7%d8%b1%d8%ac%db%8c-%d9%85%db%8c-%da%af%db%8c%d8%b1%d8%af%d8%9f-%d9%85%d8%af/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "خبری از انتقال مهاجم لژیونر به پرسپولیس نیست",
-      "url": "https://perspolisnews.ir/%d8%ae%d8%a8%d8%b1%db%8c-%d8%a7%d8%b2-%d8%a7%d9%86%d8%aa%d9%82%d8%a7%d9%84-%d9%85%d9%87%d8%a7%d8%ac%d9%85-%d9%84%da%98%db%8c%d9%88%d9%86%d8%b1-%d8%a8%d9%87-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "تغییر در برنامه تمرین پرسپولیس / حضور هواداران منتفی شد",
-      "url": "https://perspolisnews.ir/%d9%88%d8%b2%db%8c%d8%b1-%d9%88%d8%b1%d8%b2%d8%b4-%d8%a8%d8%b1%d9%86%d8%a7%d9%85%d9%87-%d8%aa%d8%a7%d8%b1%d8%aa%d8%a7%d8%b1-%d8%b1%d8%a7-%d8%aa%d8%ba%db%8c%db%8c%d8%b1-%d8%af%d8%a7%d8%af%d8%9b-%d8%a7/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "افسر امنیتی تیم فوتبال پرسپولیس انتخاب شد",
-      "url": "https://perspolisnews.ir/%d8%a7%d9%81%d8%b3%d8%b1-%d8%a7%d9%85%d9%86%db%8c%d8%aa%db%8c-%d8%aa%db%8c%d9%85-%d9%81%d9%88%d8%aa%d8%a8%d8%a7%d9%84-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a7%d9%86%d8%aa%d8%ae%d8%a7/",
       "source": "پرسپولیس نیوز"
     },
     {
@@ -44,23 +61,18 @@
       "source": "پرسپولیس نیوز"
     },
     {
+      "title": "گزارش تصویری: تمرین پرسپولیس با حضور مربی جدید پرتغالی",
+      "url": "https://perspolisnews.ir/%da%af%d8%b2%d8%a7%d8%b1%d8%b4-%d8%aa%d8%b5%d9%88%db%8c%d8%b1%db%8c-%d8%aa%d9%85%d8%b1%db%8c%d9%86-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d8%a7-%d8%ad%d8%b6%d9%88%d8%b1-%d9%85%d8%b1/",
+      "source": "پرسپولیس نیوز"
+    },
+    {
       "title": "رقابت پرسپولیس و بارسا بر سر مدافع پیکان",
       "url": "https://perspolisnews.ir/%d8%b1%d9%82%d8%a7%d8%a8%d8%aa-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d9%88-%d8%a8%d8%a7%d8%b1%d8%b3%d8%a7-%d8%a8%d8%b1-%d8%b3%d8%b1-%d9%85%d8%af%d8%a7%d9%81%d8%b9-%d9%be%db%8c%da%a9%d8%a7/",
       "source": "پرسپولیس نیوز"
     },
     {
-      "title": "نامه مهم پرسپولیس به AFC برای پس گرفتن شکایت",
-      "url": "https://perspolisnews.ir/%d9%86%d8%a7%d9%85%d9%87-%d9%85%d9%87%d9%85-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d9%87-afc-%d8%a8%d8%b1%d8%a7%db%8c-%d9%be%d8%b3-%da%af%d8%b1%d9%81%d8%aa%d9%86-%d8%b4%da%a9%d8%a7/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "سرپرست حراست و مشاور امور فرهنگی پرسپولیس تغییر کرد",
-      "url": "https://perspolisnews.ir/%d8%b3%d8%b1%d9%be%d8%b1%d8%b3%d8%aa-%d8%ad%d8%b1%d8%a7%d8%b3%d8%aa-%d9%88-%d9%85%d8%b4%d8%a7%d9%88%d8%b1-%d8%a7%d9%85%d9%88%d8%b1-%d9%81%d8%b1%d9%87%d9%86%da%af%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "کوچ پرسپولیس به خانه با تصمیم تارتار",
-      "url": "https://perspolisnews.ir/%da%a9%d9%88%da%86-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d9%87-%d8%ae%d8%a7%d9%86%d9%87-%d8%a8%d8%a7-%d8%aa%d8%b5%d9%85%db%8c%d9%85-%d8%aa%d8%a7%d8%b1%d8%aa%d8%a7%d8%b1/",
+      "title": "پرسپولیس باز هم مهاجم خارجی می گیرد؟/ مدیر برنامه بیفوما گزینه رو کرد",
+      "url": "https://perspolisnews.ir/%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d8%a7%d8%b2-%d9%87%d9%85-%d9%85%d9%87%d8%a7%d8%ac%d9%85-%d8%ae%d8%a7%d8%b1%d8%ac%db%8c-%d9%85%db%8c-%da%af%db%8c%d8%b1%d8%af%d8%9f-%d9%85%d8%af/",
       "source": "پرسپولیس نیوز"
     },
     {
@@ -69,43 +81,28 @@
       "source": "پرسپولیس نیوز"
     },
     {
-      "title": "تمام رکوردهای برد پرگل پرسپولیس مقابل سپاهان",
-      "url": "https://perspolisnews.ir/%d8%aa%d9%85%d8%a7%d9%85-%d8%b1%da%a9%d9%88%d8%b1%d8%af%d9%87%d8%a7%db%8c-%d8%a8%d8%b1%d8%af-%d9%be%d8%b1%da%af%d9%84-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d9%85%d9%82%d8%a7%d8%a8%d9%84/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "حسینی دروازه‌بان محبوب پرسپولیس",
-      "url": "https://perspolisnews.ir/%d8%ad%d8%b3%db%8c%d9%86%db%8c-%d8%af%d8%b1%d9%88%d8%a7%d8%b2%d9%87%d8%a8%d8%a7%d9%86-%d9%85%d8%ad%d8%a8%d9%88%d8%a8-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "مرد بازی‌های بزرگ پرسپولیس کیست؟",
-      "url": "https://arteshesorkh.com/post/%D9%85%D8%B1%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C-%D9%87%D8%A7%DB%8C-%D8%A8%D8%B2%D8%B1%DA%AF-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%DA%A9%DB%8C%D8%B3%D8%AA%D8%9F",
+      "title": "رختکن پرسپولیس متحدتر از همیشه",
+      "url": "https://arteshesorkh.com/post/%D8%B1%D8%AE%D8%AA%DA%A9%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%85%D8%AA%D8%AD%D8%AF%D8%AA%D8%B1-%D8%A7%D8%B2-%D9%87%D9%85%DB%8C%D8%B4%D9%87",
       "source": "ارتش سرخ"
     },
     {
-      "title": "باکیچ در آستانه خروج از پرسپولیس",
-      "url": "https://arteshesorkh.com/post/%D8%A8%D8%A7%DA%A9%DB%8C%DA%86-%D8%AF%D8%B1-%D8%A2%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D8%AE%D8%B1%D9%88%D8%AC-%D8%A7%D8%B2-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
+      "title": "مزایده فروش ۲ ورزشگاه پرسپولیس به خاطر بدهی!",
+      "url": "https://arteshesorkh.com/post/%D9%85%D8%B2%D8%A7%DB%8C%D8%AF%D9%87-%D9%81%D8%B1%D9%88%D8%B4-%DB%B2-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D9%87-%D8%AE%D8%A7%D8%B7%D8%B1-%D8%A8%D8%AF%D9%87%DB%8C-",
       "source": "ارتش سرخ"
     },
     {
-      "title": "سخنگو، پرسپولیس را به لبه پرتگاه برد!",
-      "url": "https://arteshesorkh.com/post/%D8%B3%D8%AE%D9%86%DA%AF%D9%88%D8%8C-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%B1%D8%A7-%D8%A8%D9%87-%D9%84%D8%A8%D9%87-%D9%BE%D8%B1%D8%AA%DA%AF%D8%A7%D9%87-%D8%A8%D8%B1%D8%AF-",
+      "title": "اعلام زمان دیدار دوستانه تیم امید و پرسپولیس",
+      "url": "https://arteshesorkh.com/post/%D8%A7%D8%B9%D9%84%D8%A7%D9%85-%D8%B2%D9%85%D8%A7%D9%86-%D8%AF%DB%8C%D8%AF%D8%A7%D8%B1-%D8%AF%D9%88%D8%B3%D8%AA%D8%A7%D9%86%D9%87-%D8%AA%DB%8C%D9%85-%D8%A7%D9%85%DB%8C%D8%AF-%D9%88-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
       "source": "ارتش سرخ"
     },
     {
-      "title": "تارتار پرسپولیس را به شهیدکاظمی برد",
-      "url": "https://arteshesorkh.com/post/%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%B1%D8%A7-%D8%A8%D9%87-%D8%B4%D9%87%DB%8C%D8%AF%DA%A9%D8%A7%D8%B8%D9%85%DB%8C-%D8%A8%D8%B1%D8%AF",
+      "title": "پرسپولیس امسال بیشتر می‌دود",
+      "url": "https://arteshesorkh.com/post/%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A7%D9%85%D8%B3%D8%A7%D9%84-%D8%A8%DB%8C%D8%B4%D8%AA%D8%B1-%D9%85%DB%8C-%D8%AF%D9%88%D8%AF",
       "source": "ارتش سرخ"
     },
     {
-      "title": "آمار محشر ستاره پرسپولیس، در حد لالیگا",
-      "url": "https://arteshesorkh.com/post/%D8%A2%D9%85%D8%A7%D8%B1-%D9%85%D8%AD%D8%B4%D8%B1-%D8%B3%D8%AA%D8%A7%D8%B1%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3%D8%8C-%D8%AF%D8%B1-%D8%AD%D8%AF-%D9%84%D8%A7%D9%84%DB%8C%DA%AF%D8%A7",
-      "source": "ارتش سرخ"
-    },
-    {
-      "title": "زارعی: امکان لغو مجوز پرسپولیس وجود دارد",
-      "url": "https://arteshesorkh.com/post/%D8%B2%D8%A7%D8%B1%D8%B9%DB%8C--%D8%A7%D9%85%DA%A9%D8%A7%D9%86-%D9%84%D8%BA%D9%88-%D9%85%D8%AC%D9%88%D8%B2-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%88%D8%AC%D9%88%D8%AF-%D8%AF%D8%A7%D8%B1%D8%AF",
+      "title": "جریمه پرسپولیسی‌ها بخشیده می‌شود",
+      "url": "https://arteshesorkh.com/post/%D8%AC%D8%B1%DB%8C%D9%85%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3%DB%8C-%D9%87%D8%A7-%D8%A8%D8%AE%D8%B4%DB%8C%D8%AF%D9%87-%D9%85%DB%8C-%D8%B4%D9%88%D8%AF",
       "source": "ارتش سرخ"
     },
     {
@@ -147,66 +144,6 @@
       "title": "هفته یازدهم: نساجی - پرسپولیس",
       "url": "https://arteshesorkh.com/post/%D9%87%D9%81%D8%AA%D9%87-%DB%8C%D8%A7%D8%B2%D8%AF%D9%87%D9%85--%D9%86%D8%B3%D8%A7%D8%AC%DB%8C---%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
       "source": "ارتش سرخ"
-    },
-    {
-      "title": "احمد نیک‌بختیان سرپرست حراست باشگاه پرسپولیس و مشاور امور فرهنگی شد",
-      "url": "https://fc-perspolis.com/42184-%d8%a7%d8%ad%d9%85%d8%af-%d9%86%db%8c%da%a9%d8%a8%d8%ae%d8%aa%db%8c%d8%a7%d9%86-%d8%b3%d8%b1%d9%be%d8%b1%d8%b3%d8%aa-%d8%ad%d8%b1%d8%a7%d8%b3%d8%aa-%d8%a8%d8%a7%d8%b4%da%af%d8%a7%d9%87-%d9%be/",
-      "source": "باشگاه پرسپولیس"
-    },
-    {
-      "title": "لغو دیدار پرسپولیس در هفته هشتم لیگ دسته یک والیبال",
-      "url": "https://fc-perspolis.com/42182-%d9%84%d8%ba%d9%88-%d8%af%db%8c%d8%af%d8%a7%d8%b1-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%af%d8%b1-%d9%87%d9%81%d8%aa%d9%87-%d9%87%d8%b4%d8%aa%d9%85-%d9%84%db%8c%da%af-%d8%af%d8%b3%d8%aa/",
-      "source": "باشگاه پرسپولیس"
-    },
-    {
-      "title": "تمرین پرسپولیس – چهارشنبه ۱۸ آذر ۱۴۰۵ 18 آذر 1405",
-      "url": "https://fc-perspolis.com/album/%d8%aa%d9%85%d8%b1%db%8c%d9%86-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%da%86%d9%87%d8%a7%d8%b1%d8%b4%d9%86%d8%a8%d9%87-%db%b1%db%b8-%d8%a2%d8%b0%d8%b1-%db%b1%db%b4%db%b0%db%b5/",
-      "source": "باشگاه پرسپولیس"
-    },
-    {
-      "title": "پرسپولیس – سپاهان – جمعه 13 آذر 1405 13 آذر 1405",
-      "url": "https://fc-perspolis.com/album/%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%b3%d9%be%d8%a7%d9%87%d8%a7%d9%86-%d8%ac%d9%85%d8%b9%d9%87-13-%d8%a2%d8%b0%d8%b1-1405/",
-      "source": "باشگاه پرسپولیس"
-    },
-    {
-      "title": "لیگ برتر 1405-08-15 - 16:30 پرسپولیس فجر سپاسی شیراز - نتیجه نهایی",
-      "url": "https://fc-perspolis.com/event/pers-fajr-3-2-2/",
-      "source": "باشگاه پرسپولیس"
-    },
-    {
-      "title": "لیگ برتر 1405-08-09 - 16:30 پرسپولیس نساجی مازندران 1 - 0 نتیجه نهایی",
-      "url": "https://fc-perspolis.com/event/pers-nasajii-3-2-2/",
-      "source": "باشگاه پرسپولیس"
-    },
-    {
-      "title": "پرسپولیس vs صنعت نفت آبادان",
-      "url": "https://fc-perspolis.com/event/pers-nafabadan-3-2/",
-      "source": "باشگاه پرسپولیس"
-    },
-    {
-      "title": "پرسپولیس vs استقلال خوزستان",
-      "url": "https://fc-perspolis.com/event/pers-khozestan405/",
-      "source": "باشگاه پرسپولیس"
-    },
-    {
-      "title": "پرسپولیس vs خیبر خرم اباد",
-      "url": "https://fc-perspolis.com/event/pers-khybar/",
-      "source": "باشگاه پرسپولیس"
-    },
-    {
-      "title": "پرسپولیس vs ذوب آهن",
-      "url": "https://fc-perspolis.com/event/pers-khozestan405-2-2/",
-      "source": "باشگاه پرسپولیس"
-    },
-    {
-      "title": "پرسپولیس vs استقلال",
-      "url": "https://fc-perspolis.com/event/pers-khozestan405-2/",
-      "source": "باشگاه پرسپولیس"
-    },
-    {
-      "title": "پرسپولیس vs چادرملو",
-      "url": "https://fc-perspolis.com/event/%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-vs-%da%86%d8%a7%d8%af%d8%b1%d9%85%d9%84%d9%88-%d8%a7%d8%b1%d8%af%da%a9%d8%a7%d9%86-2/",
-      "source": "باشگاه پرسپولیس"
     }
   ]
 }
