@@ -1,7 +1,9 @@
 {
-  "updated_at": "2026-12-20T23:56:37.916307+00:00",
+  "updated_at": "2026-12-21T04:26:06.979476+00:00",
   "sources": 3,
-  "failed_sources": [],
+  "failed_sources": [
+    "ارتش سرخ"
+  ],
   "news": [
     {
       "title": "توافق پرسپولیس با اولین خرید زمستانی؟",
@@ -77,76 +79,6 @@
       "title": "اعضای هیئت‌مدیره پرسپولیس ابقا شدند",
       "url": "https://perspolisnews.ir/%d8%a7%d8%b9%d8%b6%d8%a7%db%8c-%d9%87%db%8c%d8%a6%d8%aa%d9%85%d8%af%db%8c%d8%b1%d9%87-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a7%d8%a8%d9%82%d8%a7-%d8%b4%d8%af%d9%86%d8%af/",
       "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "آخرین عضو هیات مدیره پرسپولیس هم ماندنی شد",
-      "url": "https://arteshesorkh.com/post/%D8%A2%D8%AE%D8%B1%DB%8C%D9%86-%D8%B9%D8%B6%D9%88-%D9%87%DB%8C%D8%A7%D8%AA-%D9%85%D8%AF%DB%8C%D8%B1%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%87%D9%85-%D9%85%D8%A7%D9%86%D8%AF%D9%86%DB%8C-%D8%B4%D8%AF",
-      "source": "ارتش سرخ"
-    },
-    {
-      "title": "دو ورزشگاه پرسپولیس رفع توقیف شدند",
-      "url": "https://arteshesorkh.com/post/%D8%AF%D9%88-%D9%88%D8%B1%D8%B2%D8%B4%DA%AF%D8%A7%D9%87-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%B1%D9%81%D8%B9-%D8%AA%D9%88%D9%82%DB%8C%D9%81-%D8%B4%D8%AF%D9%86%D8%AF",
-      "source": "ارتش سرخ"
-    },
-    {
-      "title": "تلاش پرسپولیس برای لغو رأی جنجالی",
-      "url": "https://arteshesorkh.com/post/%D8%AA%D9%84%D8%A7%D8%B4-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%84%D8%BA%D9%88-%D8%B1%D8%A3%DB%8C-%D8%AC%D9%86%D8%AC%D8%A7%D9%84%DB%8C",
-      "source": "ارتش سرخ"
-    },
-    {
-      "title": "بهترین عملکرد پرسپولیس در چهار سال گذشته",
-      "url": "https://arteshesorkh.com/post/%D8%A8%D9%87%D8%AA%D8%B1%DB%8C%D9%86-%D8%B9%D9%85%D9%84%DA%A9%D8%B1%D8%AF-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1-%DA%86%D9%87%D8%A7%D8%B1-%D8%B3%D8%A7%D9%84-%DA%AF%D8%B0%D8%B4%D8%AA%D9%87",
-      "source": "ارتش سرخ"
-    },
-    {
-      "title": "آشوبی: پرسپولیس طبق انتظار نتیجه می‌گیرد",
-      "url": "https://arteshesorkh.com/post/%D8%A2%D8%B4%D9%88%D8%A8%DB%8C--%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%B7%D8%A8%D9%82-%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D9%86%D8%AA%DB%8C%D8%AC%D9%87-%D9%85%DB%8C-%DA%AF%DB%8C%D8%B1%D8%AF",
-      "source": "ارتش سرخ"
-    },
-    {
-      "title": "درخشان: پرسپولیس کار سختی برای قهرمانی دارد",
-      "url": "https://arteshesorkh.com/post/%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86--%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%DA%A9%D8%A7%D8%B1-%D8%B3%D8%AE%D8%AA%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AF%D8%A7%D8%B1%D8%AF",
-      "source": "ارتش سرخ"
-    },
-    {
-      "title": "خانمحمدی: پرسپولیس بازیکن تاثیرگذار می خواهد",
-      "url": "https://arteshesorkh.com/post/%D8%AE%D8%A7%D9%86%D9%85%D8%AD%D9%85%D8%AF%DB%8C--%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%AA%D8%A7%D8%AB%DB%8C%D8%B1%DA%AF%D8%B0%D8%A7%D8%B1-%D9%85%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%D8%AF",
-      "source": "ارتش سرخ"
-    },
-    {
-      "title": "کرمانی‌مقدم: پرسپولیس بازی سختی در سیرجان خواهد داشت",
-      "url": "https://arteshesorkh.com/post/%DA%A9%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D9%85%D9%82%D8%AF%D9%85--%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%B3%D8%AE%D8%AA%DB%8C-%D8%AF%D8%B1-%D8%B3%DB%8C%D8%B1%D8%AC%D8%A7%D9%86-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%AF%D8%A7%D8%B4%D8%AA",
-      "source": "ارتش سرخ"
-    },
-    {
-      "title": "کاویانپور: نقش باقری در پرسپولیس فراتر از دستیاری است",
-      "url": "https://arteshesorkh.com/post/%DA%A9%D8%A7%D9%88%DB%8C%D8%A7%D9%86%D9%BE%D9%88%D8%B1--%D9%86%D9%82%D8%B4-%D8%A8%D8%A7%D9%82%D8%B1%DB%8C-%D8%AF%D8%B1-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%81%D8%B1%D8%A7%D8%AA%D8%B1-%D8%A7%D8%B2-%D8%AF%D8%B3%D8%AA%DB%8C%D8%A7%D8%B1%DB%8C-%D8%A7%D8%B3%D8%AA",
-      "source": "ارتش سرخ"
-    },
-    {
-      "title": "هفته شانزدهم: گل‌گهر - پرسپولیس",
-      "url": "https://arteshesorkh.com/post/%D9%87%D9%81%D8%AA%D9%87-%D8%B4%D8%A7%D9%86%D8%B2%D8%AF%D9%87%D9%85--%DA%AF%D9%84-%DA%AF%D9%87%D8%B1---%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
-      "source": "ارتش سرخ"
-    },
-    {
-      "title": "هفته پانزدهم: پرسپولیس - سپاهان",
-      "url": "https://arteshesorkh.com/post/%D9%87%D9%81%D8%AA%D9%87-%D9%BE%D8%A7%D9%86%D8%B2%D8%AF%D9%87%D9%85--%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3---%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86",
-      "source": "ارتش سرخ"
-    },
-    {
-      "title": "هفته چهاردهم: آلومینیوم - پرسپولیس",
-      "url": "https://arteshesorkh.com/post/%D9%87%D9%81%D8%AA%D9%87-%DA%86%D9%87%D8%A7%D8%B1%D8%AF%D9%87%D9%85--%D8%A2%D9%84%D9%88%D9%85%DB%8C%D9%86%DB%8C%D9%88%D9%85---%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
-      "source": "ارتش سرخ"
-    },
-    {
-      "title": "هفته سیزدهم: پرسپولیس - پیکان",
-      "url": "https://arteshesorkh.com/post/%D9%87%D9%81%D8%AA%D9%87-%D8%B3%DB%8C%D8%B2%D8%AF%D9%87%D9%85--%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3---%D9%BE%DB%8C%DA%A9%D8%A7%D9%86",
-      "source": "ارتش سرخ"
-    },
-    {
-      "title": "هفته دوازدهم: پرسپولیس - فجرسپاسی",
-      "url": "https://arteshesorkh.com/post/%D9%87%D9%81%D8%AA%D9%87-%D8%AF%D9%88%D8%A7%D8%B2%D8%AF%D9%87%D9%85--%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3---%D9%81%D8%AC%D8%B1%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C",
-      "source": "ارتش سرخ"
     },
     {
       "title": "ستاره پرسپولیس به تیم ملی جوانان دعوت شد",
