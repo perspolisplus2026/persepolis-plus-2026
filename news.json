@@ -1,10 +1,15 @@
 {
-  "updated_at": "2026-12-23T16:26:55.806520+00:00",
+  "updated_at": "2026-12-23T21:27:49.927476+00:00",
   "sources": 3,
   "failed_sources": [
-    "ارتش سرخ"
+    "باشگاه پرسپولیس"
   ],
   "news": [
+    {
+      "title": "اعلام زمان نشست خبری سرمربی پرسپولیس و چادرملو",
+      "url": "https://perspolisnews.ir/%d8%a7%d8%b9%d9%84%d8%a7%d9%85-%d8%b2%d9%85%d8%a7%d9%86-%d9%86%d8%b4%d8%b3%d8%aa-%d8%ae%d8%a8%d8%b1%db%8c-%d8%b3%d8%b1%d9%85%d8%b1%d8%a8%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d9%88-2/",
+      "source": "پرسپولیس نیوز"
+    },
     {
       "title": "گزارش تصویری: تمرین چهارشنبه پرسپولیس",
       "url": "https://perspolisnews.ir/%da%af%d8%b2%d8%a7%d8%b1%d8%b4-%d8%aa%d8%b5%d9%88%db%8c%d8%b1%db%8c-%d8%aa%d9%85%d8%b1%db%8c%d9%86-%da%86%d9%87%d8%a7%d8%b1%d8%b4%d9%86%d8%a8%d9%87-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-27/",
@@ -31,16 +36,6 @@
       "source": "پرسپولیس نیوز"
     },
     {
-      "title": "بلیت‌فروشی بازی پرسپولیس – چادرملو آغاز شد",
-      "url": "https://perspolisnews.ir/%d8%a8%d9%84%db%8c%d8%aa%d9%81%d8%b1%d9%88%d8%b4%db%8c-%d8%a8%d8%a7%d8%b2%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%da%86%d8%a7%d8%af%d8%b1%d9%85%d9%84%d9%88-%d8%a2/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "گزارش تصویری: تمرین پرسپولیس با حضور هواداران",
-      "url": "https://perspolisnews.ir/%da%af%d8%b2%d8%a7%d8%b1%d8%b4-%d8%aa%d8%b5%d9%88%db%8c%d8%b1%db%8c-%d8%aa%d9%85%d8%b1%db%8c%d9%86-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d8%a7-%d8%ad%d8%b6%d9%88%d8%b1-%d9%87%d9%88/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
       "title": "تاریخچه پرسپولیس",
       "url": "https://perspolisnews.ir/%da%a9%d8%a7%d9%85%d9%84-%d8%aa%d8%b1%db%8c%d9%86-%d8%aa%d8%a7%d8%b1%db%8c%d8%ae%da%86%d9%87-%d8%a8%d8%a7%d8%b4%da%af%d8%a7%d9%87-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3/",
       "source": "پرسپولیس نیوز"
@@ -48,6 +43,11 @@
     {
       "title": "برنامه بازی‌های پرسپولیس",
       "url": "https://perspolisnews.ir/team/%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3/",
+      "source": "پرسپولیس نیوز"
+    },
+    {
+      "title": "گزارش تصویری: تمرین پرسپولیس با حضور هواداران",
+      "url": "https://perspolisnews.ir/%da%af%d8%b2%d8%a7%d8%b1%d8%b4-%d8%aa%d8%b5%d9%88%db%8c%d8%b1%db%8c-%d8%aa%d9%85%d8%b1%db%8c%d9%86-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d8%a7-%d8%ad%d8%b6%d9%88%d8%b1-%d9%87%d9%88/",
       "source": "پرسپولیس نیوز"
     },
     {
@@ -61,18 +61,13 @@
       "source": "پرسپولیس نیوز"
     },
     {
+      "title": "بلیت‌فروشی بازی پرسپولیس – چادرملو آغاز شد",
+      "url": "https://perspolisnews.ir/%d8%a8%d9%84%db%8c%d8%aa%d9%81%d8%b1%d9%88%d8%b4%db%8c-%d8%a8%d8%a7%d8%b2%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%da%86%d8%a7%d8%af%d8%b1%d9%85%d9%84%d9%88-%d8%a2/",
+      "source": "پرسپولیس نیوز"
+    },
+    {
       "title": "نقش پررنگ مربی پرسپولیس در جذب یک اکوادوری",
       "url": "https://perspolisnews.ir/%d9%86%d9%82%d8%b4-%d9%be%d8%b1%d8%b1%d9%86%da%af-%d9%85%d8%b1%d8%a8%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%af%d8%b1-%d8%ac%d8%b0%d8%a8-%db%8c%da%a9-%d8%a7%da%a9%d9%88%d8%a7%d8%af/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "آمادگی پرسپولیس برای فروش بازیکنان ازبکستانی",
-      "url": "https://perspolisnews.ir/%d8%a2%d9%85%d8%a7%d8%af%da%af%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d8%b1%d8%a7%db%8c-%d9%81%d8%b1%d9%88%d8%b4-%d8%a8%d8%a7%d8%b2%db%8c%da%a9%d9%86%d8%a7%d9%86-%d8%a7%d8%b2/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "برگزاری تمرین پرسپولیس در حضور هواداران و در غیاب ۶ بازیکن",
-      "url": "https://perspolisnews.ir/%d8%a8%d8%b1%da%af%d8%b2%d8%a7%d8%b1%db%8c-%d8%aa%d9%85%d8%b1%db%8c%d9%86-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%af%d8%b1-%d8%ad%d8%b6%d9%88%d8%b1-%d9%87%d9%88%d8%a7%d8%af%d8%a7%d8%b1/",
       "source": "پرسپولیس نیوز"
     },
     {
@@ -81,69 +76,84 @@
       "source": "پرسپولیس نیوز"
     },
     {
-      "title": "پیام تبریک باشگاه پرسپولیس به مناسبت میلاد با سعادت حضرت علی(ع) و روز مرد",
-      "url": "https://fc-perspolis.com/42696-%d9%be%db%8c%d8%a7%d9%85-%d8%aa%d8%a8%d8%b1%db%8c%da%a9-%d8%a8%d8%a7%d8%b4%da%af%d8%a7%d9%87-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d9%87-%d9%85%d9%86%d8%a7%d8%b3%d8%a8%d8%aa-%d9%85-3/",
-      "source": "باشگاه پرسپولیس"
+      "title": "تمام رکوردهای برد پرگل پرسپولیس مقابل سپاهان",
+      "url": "https://perspolisnews.ir/%d8%aa%d9%85%d8%a7%d9%85-%d8%b1%da%a9%d9%88%d8%b1%d8%af%d9%87%d8%a7%db%8c-%d8%a8%d8%b1%d8%af-%d9%be%d8%b1%da%af%d9%84-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d9%85%d9%82%d8%a7%d8%a8%d9%84/",
+      "source": "پرسپولیس نیوز"
     },
     {
-      "title": "آغاز بلیت‌فروشی بازی پرسپولیس – چادرملو",
-      "url": "https://fc-perspolis.com/42667-%d8%a2%d8%ba%d8%a7%d8%b2-%d8%a8%d9%84%db%8c%d8%aa%d9%81%d8%b1%d9%88%d8%b4%db%8c-%d8%a8%d8%a7%d8%b2%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%da%86%d8%a7%d8%af%d8%b1/",
-      "source": "باشگاه پرسپولیس"
+      "title": "زمان حضور سگندو در گروی توافق نهایی با پرسپولیس",
+      "url": "https://arteshesorkh.com/post/%D8%B2%D9%85%D8%A7%D9%86-%D8%AD%D8%B6%D9%88%D8%B1-%D8%B3%DA%AF%D9%86%D8%AF%D9%88-%D8%AF%D8%B1-%DA%AF%D8%B1%D9%88%DB%8C-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D9%86%D9%87%D8%A7%DB%8C%DB%8C-%D8%A8%D8%A7-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
+      "source": "ارتش سرخ"
     },
     {
-      "title": "تمرین تیم فوتبال بانوان پرسپولیس؛ آماده‌سازی برای دیدار جمعه",
-      "url": "https://fc-perspolis.com/42662-%d8%aa%d9%85%d8%b1%db%8c%d9%86-%d8%aa%db%8c%d9%85-%d9%81%d9%88%d8%aa%d8%a8%d8%a7%d9%84-%d8%a8%d8%a7%d9%86%d9%88%d8%a7%d9%86-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3%d8%9b-%d8%a2%d9%85%d8%a7/",
-      "source": "باشگاه پرسپولیس"
+      "title": "دو شرط پرسپولیس برای جدایی مهاجم ۸۰۰ هزار یورویی",
+      "url": "https://arteshesorkh.com/post/%D8%AF%D9%88-%D8%B4%D8%B1%D8%B7-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%B1%D8%A7%DB%8C-%D8%AC%D8%AF%D8%A7%DB%8C%DB%8C-%D9%85%D9%87%D8%A7%D8%AC%D9%85-%DB%B8%DB%B0%DB%B0-%D9%87%D8%B2%D8%A7%D8%B1-%DB%8C%D9%88%D8%B1%D9%88%DB%8C%DB%8C",
+      "source": "ارتش سرخ"
     },
     {
-      "title": "تمرین پرسپولیس – سه‌شنبه 1 دی 1405 1 دی 1405",
-      "url": "https://fc-perspolis.com/album/%d8%aa%d9%85%d8%b1%db%8c%d9%86-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%b3%d9%87%d8%b4%d9%86%d8%a8%d9%87-1-%d8%af%db%8c-1405/",
-      "source": "باشگاه پرسپولیس"
+      "title": "پرسپولیس در شهرقدس به دنبال انتقام از چادرملو",
+      "url": "https://arteshesorkh.com/post/%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1-%D8%B4%D9%87%D8%B1%D9%82%D8%AF%D8%B3-%D8%A8%D9%87-%D8%AF%D9%86%D8%A8%D8%A7%D9%84-%D8%A7%D9%86%D8%AA%D9%82%D8%A7%D9%85-%D8%A7%D8%B2-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88",
+      "source": "ارتش سرخ"
     },
     {
-      "title": "تمرین پرسپولیس – یکشنبه 29 آذر 1405 29 آذر 1405",
-      "url": "https://fc-perspolis.com/album/%d8%aa%d9%85%d8%b1%db%8c%d9%86-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%db%8c%da%a9%d8%b4%d9%86%d8%a8%d9%87-29-%d8%a2%d8%b0%d8%b1-1405/",
-      "source": "باشگاه پرسپولیس"
+      "title": "پرسپولیس با سه ستاره آکادمی خود قرارداد بست",
+      "url": "https://arteshesorkh.com/post/%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%A7-%D8%B3%D9%87-%D8%B3%D8%AA%D8%A7%D8%B1%D9%87-%D8%A2%DA%A9%D8%A7%D8%AF%D9%85%DB%8C-%D8%AE%D9%88%D8%AF-%D9%82%D8%B1%D8%A7%D8%B1%D8%AF%D8%A7%D8%AF-%D8%A8%D8%B3%D8%AA",
+      "source": "ارتش سرخ"
     },
     {
-      "title": "لیگ برتر 1405-08-15 - 16:30 پرسپولیس فجر سپاسی شیراز - نتیجه نهایی",
-      "url": "https://fc-perspolis.com/event/pers-fajr-3-2-2/",
-      "source": "باشگاه پرسپولیس"
+      "title": "مدیران پرسپولیس در انتظار تصمیم تارتار درباره سلمانی",
+      "url": "https://arteshesorkh.com/post/%D9%85%D8%AF%DB%8C%D8%B1%D8%A7%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1-%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D8%AA%D8%B5%D9%85%DB%8C%D9%85-%D8%AA%D8%A7%D8%B1%D8%AA%D8%A7%D8%B1-%D8%AF%D8%B1%D8%A8%D8%A7%D8%B1%D9%87-%D8%B3%D9%84%D9%85%D8%A7%D9%86%DB%8C",
+      "source": "ارتش سرخ"
     },
     {
-      "title": "لیگ برتر 1405-08-09 - 16:30 پرسپولیس نساجی مازندران 1 - 0 نتیجه نهایی",
-      "url": "https://fc-perspolis.com/event/pers-nasajii-3-2-2/",
-      "source": "باشگاه پرسپولیس"
+      "title": "رافت: پرسپولیس نیازی به خرید بازیکن ندارد",
+      "url": "https://arteshesorkh.com/post/%D8%B1%D8%A7%D9%81%D8%AA--%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%86%DB%8C%D8%A7%D8%B2%DB%8C-%D8%A8%D9%87-%D8%AE%D8%B1%DB%8C%D8%AF-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D9%86%D8%AF%D8%A7%D8%B1%D8%AF",
+      "source": "ارتش سرخ"
     },
     {
-      "title": "پرسپولیس vs صنعت نفت آبادان",
-      "url": "https://fc-perspolis.com/event/pers-nafabadan-3-2/",
-      "source": "باشگاه پرسپولیس"
+      "title": "نصرتی: پرسپولیس باید به یک ترکیب ثابت برسد",
+      "url": "https://arteshesorkh.com/post/%D9%86%D8%B5%D8%B1%D8%AA%DB%8C--%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%A7%DB%8C%D8%AF-%D8%A8%D9%87-%DB%8C%DA%A9-%D8%AA%D8%B1%DA%A9%DB%8C%D8%A8-%D8%AB%D8%A7%D8%A8%D8%AA-%D8%A8%D8%B1%D8%B3%D8%AF",
+      "source": "ارتش سرخ"
     },
     {
-      "title": "پرسپولیس vs استقلال خوزستان",
-      "url": "https://fc-perspolis.com/event/pers-khozestan405/",
-      "source": "باشگاه پرسپولیس"
+      "title": "آشوبی: پرسپولیس طبق انتظار نتیجه می‌گیرد",
+      "url": "https://arteshesorkh.com/post/%D8%A2%D8%B4%D9%88%D8%A8%DB%8C--%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%B7%D8%A8%D9%82-%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D9%86%D8%AA%DB%8C%D8%AC%D9%87-%D9%85%DB%8C-%DA%AF%DB%8C%D8%B1%D8%AF",
+      "source": "ارتش سرخ"
     },
     {
-      "title": "پرسپولیس vs خیبر خرم اباد",
-      "url": "https://fc-perspolis.com/event/pers-khybar/",
-      "source": "باشگاه پرسپولیس"
+      "title": "درخشان: پرسپولیس کار سختی برای قهرمانی دارد",
+      "url": "https://arteshesorkh.com/post/%D8%AF%D8%B1%D8%AE%D8%B4%D8%A7%D9%86--%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%DA%A9%D8%A7%D8%B1-%D8%B3%D8%AE%D8%AA%DB%8C-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%82%D9%87%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D8%AF%D8%A7%D8%B1%D8%AF",
+      "source": "ارتش سرخ"
     },
     {
-      "title": "پرسپولیس vs ذوب آهن",
-      "url": "https://fc-perspolis.com/event/pers-khozestan405-2-2/",
-      "source": "باشگاه پرسپولیس"
+      "title": "خانمحمدی: پرسپولیس بازیکن تاثیرگذار می خواهد",
+      "url": "https://arteshesorkh.com/post/%D8%AE%D8%A7%D9%86%D9%85%D8%AD%D9%85%D8%AF%DB%8C--%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%A7%D8%B2%DB%8C%DA%A9%D9%86-%D8%AA%D8%A7%D8%AB%DB%8C%D8%B1%DA%AF%D8%B0%D8%A7%D8%B1-%D9%85%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%D8%AF",
+      "source": "ارتش سرخ"
     },
     {
-      "title": "پرسپولیس vs استقلال",
-      "url": "https://fc-perspolis.com/event/pers-khozestan405-2/",
-      "source": "باشگاه پرسپولیس"
+      "title": "کرمانی‌مقدم: پرسپولیس بازی سختی در سیرجان خواهد داشت",
+      "url": "https://arteshesorkh.com/post/%DA%A9%D8%B1%D9%85%D8%A7%D9%86%DB%8C-%D9%85%D9%82%D8%AF%D9%85--%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%A7%D8%B2%DB%8C-%D8%B3%D8%AE%D8%AA%DB%8C-%D8%AF%D8%B1-%D8%B3%DB%8C%D8%B1%D8%AC%D8%A7%D9%86-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%AF%D8%A7%D8%B4%D8%AA",
+      "source": "ارتش سرخ"
     },
     {
-      "title": "پرسپولیس vs چادرملو",
-      "url": "https://fc-perspolis.com/event/%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-vs-%da%86%d8%a7%d8%af%d8%b1%d9%85%d9%84%d9%88-%d8%a7%d8%b1%d8%af%da%a9%d8%a7%d9%86-2/",
-      "source": "باشگاه پرسپولیس"
+      "title": "هفته شانزدهم: گل‌گهر - پرسپولیس",
+      "url": "https://arteshesorkh.com/post/%D9%87%D9%81%D8%AA%D9%87-%D8%B4%D8%A7%D9%86%D8%B2%D8%AF%D9%87%D9%85--%DA%AF%D9%84-%DA%AF%D9%87%D8%B1---%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
+      "source": "ارتش سرخ"
+    },
+    {
+      "title": "هفته پانزدهم: پرسپولیس - سپاهان",
+      "url": "https://arteshesorkh.com/post/%D9%87%D9%81%D8%AA%D9%87-%D9%BE%D8%A7%D9%86%D8%B2%D8%AF%D9%87%D9%85--%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3---%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86",
+      "source": "ارتش سرخ"
+    },
+    {
+      "title": "هفته چهاردهم: آلومینیوم - پرسپولیس",
+      "url": "https://arteshesorkh.com/post/%D9%87%D9%81%D8%AA%D9%87-%DA%86%D9%87%D8%A7%D8%B1%D8%AF%D9%87%D9%85--%D8%A2%D9%84%D9%88%D9%85%DB%8C%D9%86%DB%8C%D9%88%D9%85---%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
+      "source": "ارتش سرخ"
+    },
+    {
+      "title": "هفته سیزدهم: پرسپولیس - پیکان",
+      "url": "https://arteshesorkh.com/post/%D9%87%D9%81%D8%AA%D9%87-%D8%B3%DB%8C%D8%B2%D8%AF%D9%87%D9%85--%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3---%D9%BE%DB%8C%DA%A9%D8%A7%D9%86",
+      "source": "ارتش سرخ"
     }
   ]
 }
