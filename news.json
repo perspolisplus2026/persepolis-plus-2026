@@ -1,83 +1,13 @@
 {
-  "updated_at": "2026-12-23T21:27:49.927476+00:00",
+  "updated_at": "2026-12-24T01:43:59.545651+00:00",
   "sources": 3,
   "failed_sources": [
     "باشگاه پرسپولیس"
   ],
   "news": [
     {
-      "title": "اعلام زمان نشست خبری سرمربی پرسپولیس و چادرملو",
-      "url": "https://perspolisnews.ir/%d8%a7%d8%b9%d9%84%d8%a7%d9%85-%d8%b2%d9%85%d8%a7%d9%86-%d9%86%d8%b4%d8%b3%d8%aa-%d8%ae%d8%a8%d8%b1%db%8c-%d8%b3%d8%b1%d9%85%d8%b1%d8%a8%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d9%88-2/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "گزارش تصویری: تمرین چهارشنبه پرسپولیس",
-      "url": "https://perspolisnews.ir/%da%af%d8%b2%d8%a7%d8%b1%d8%b4-%d8%aa%d8%b5%d9%88%db%8c%d8%b1%db%8c-%d8%aa%d9%85%d8%b1%db%8c%d9%86-%da%86%d9%87%d8%a7%d8%b1%d8%b4%d9%86%d8%a8%d9%87-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-27/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "ادامه حضور سرگیف در پرسپولیس",
-      "url": "https://perspolisnews.ir/%d8%a7%d8%af%d8%a7%d9%85%d9%87-%d8%ad%d8%b6%d9%88%d8%b1-%d8%b3%d8%b1%da%af%db%8c%d9%81-%d8%af%d8%b1-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "زمان حضور خرید جدید پرسپولیس در ایران",
-      "url": "https://perspolisnews.ir/%d8%b2%d9%85%d8%a7%d9%86-%d8%ad%d8%b6%d9%88%d8%b1-%d8%ae%d8%b1%db%8c%d8%af-%d8%ac%d8%af%db%8c%d8%af-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%af%d8%b1-%d8%a7%db%8c%d8%b1%d8%a7%d9%86/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "ربیع خواه: اعتماد به جوان‌ها تیم را دوباره مدعی کرد / چادرملو همیشه پرسپولیس را اذیت کرده است",
-      "url": "https://perspolisnews.ir/%d8%b1%d8%a8%db%8c%d8%b9-%d8%ae%d9%88%d8%a7%d9%87-%d8%a7%d8%b9%d8%aa%d9%85%d8%a7%d8%af-%d8%a8%d9%87-%d8%ac%d9%88%d8%a7%d9%86%d9%87%d8%a7-%d8%aa%db%8c%d9%85-%d8%b1%d8%a7-%d8%af%d9%88%d8%a8/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "قرارداد ۳ ستاره آکادمی پرسپولیس حرفه‌ای شد",
-      "url": "https://perspolisnews.ir/%d9%82%d8%b1%d8%a7%d8%b1%d8%af%d8%a7%d8%af-%db%b3-%d8%b3%d8%aa%d8%a7%d8%b1%d9%87-%d8%a2%da%a9%d8%a7%d8%af%d9%85%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%ad%d8%b1%d9%81%d9%87/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "تاریخچه پرسپولیس",
-      "url": "https://perspolisnews.ir/%da%a9%d8%a7%d9%85%d9%84-%d8%aa%d8%b1%db%8c%d9%86-%d8%aa%d8%a7%d8%b1%db%8c%d8%ae%da%86%d9%87-%d8%a8%d8%a7%d8%b4%da%af%d8%a7%d9%87-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
       "title": "برنامه بازی‌های پرسپولیس",
       "url": "https://perspolisnews.ir/team/%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "گزارش تصویری: تمرین پرسپولیس با حضور هواداران",
-      "url": "https://perspolisnews.ir/%da%af%d8%b2%d8%a7%d8%b1%d8%b4-%d8%aa%d8%b5%d9%88%db%8c%d8%b1%db%8c-%d8%aa%d9%85%d8%b1%db%8c%d9%86-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d8%a7-%d8%ad%d8%b6%d9%88%d8%b1-%d9%87%d9%88/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "گل‌گهر ۰-۱ پرسپولیس / صدرنشینی در سیرجان",
-      "url": "https://perspolisnews.ir/%da%af%d9%84%da%af%d9%87%d8%b1-0-1-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "فوری: مجوز حرفه‌ای پرسپولیس باطل شد",
-      "url": "https://perspolisnews.ir/%d9%81%d9%88%d8%b1%db%8c-%d9%85%d8%ac%d9%88%d8%b2-%d8%ad%d8%b1%d9%81%d9%87%d8%a7%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%a8%d8%a7%d8%b7%d9%84-%d8%b4%d8%af/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "بلیت‌فروشی بازی پرسپولیس – چادرملو آغاز شد",
-      "url": "https://perspolisnews.ir/%d8%a8%d9%84%db%8c%d8%aa%d9%81%d8%b1%d9%88%d8%b4%db%8c-%d8%a8%d8%a7%d8%b2%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%da%86%d8%a7%d8%af%d8%b1%d9%85%d9%84%d9%88-%d8%a2/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "نقش پررنگ مربی پرسپولیس در جذب یک اکوادوری",
-      "url": "https://perspolisnews.ir/%d9%86%d9%82%d8%b4-%d9%be%d8%b1%d8%b1%d9%86%da%af-%d9%85%d8%b1%d8%a8%db%8c-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%af%d8%b1-%d8%ac%d8%b0%d8%a8-%db%8c%da%a9-%d8%a7%da%a9%d9%88%d8%a7%d8%af/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "حسینی مقابل پرسپولیس ده تایی شد",
-      "url": "https://perspolisnews.ir/%d8%ad%d8%b3%db%8c%d9%86%db%8c-%d9%85%d9%82%d8%a7%d8%a8%d9%84-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d8%af%d9%87-%d8%aa%d8%a7%db%8c%db%8c-%d8%b4%d8%af/",
-      "source": "پرسپولیس نیوز"
-    },
-    {
-      "title": "تمام رکوردهای برد پرگل پرسپولیس مقابل سپاهان",
-      "url": "https://perspolisnews.ir/%d8%aa%d9%85%d8%a7%d9%85-%d8%b1%da%a9%d9%88%d8%b1%d8%af%d9%87%d8%a7%db%8c-%d8%a8%d8%b1%d8%af-%d9%be%d8%b1%da%af%d9%84-%d9%be%d8%b1%d8%b3%d9%be%d9%88%d9%84%db%8c%d8%b3-%d9%85%d9%82%d8%a7%d8%a8%d9%84/",
       "source": "پرسپولیس نیوز"
     },
     {
