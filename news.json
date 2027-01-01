@@ -1,14 +1,87 @@
 {
-  "updated_at": "2027-01-01T04:03:26.263631+00:00",
+  "updated_at": "2027-01-01T12:47:44.509549+00:00",
   "sources": 3,
-  "failed_sources": [
-    "ارتش سرخ"
-  ],
+  "failed_sources": [],
   "news": [
     {
       "title": "برنامه بازی‌های پرسپولیس",
       "url": "https://perspolisnews.ir/team/%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3/",
       "source": "پرسپولیس نیوز"
+    },
+    {
+      "title": "پرسپولیس راهی کیش شد؛ غیبت علیپور!",
+      "url": "https://arteshesorkh.com/post/%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%B1%D8%A7%D9%87%DB%8C-%DA%A9%DB%8C%D8%B4-%D8%B4%D8%AF%D8%9B-%D8%BA%DB%8C%D8%A8%D8%AA-%D8%B9%D9%84%DB%8C%D9%BE%D9%88%D8%B1-",
+      "source": "ارتش سرخ"
+    },
+    {
+      "title": "مصدومیت ملی‌پوش پرسپولیس جدی نیست",
+      "url": "https://arteshesorkh.com/post/%D9%85%D8%B5%D8%AF%D9%88%D9%85%DB%8C%D8%AA-%D9%85%D9%84%DB%8C-%D9%BE%D9%88%D8%B4-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AC%D8%AF%DB%8C-%D9%86%DB%8C%D8%B3%D8%AA",
+      "source": "ارتش سرخ"
+    },
+    {
+      "title": "عمری نمی‌خواهد از پرسپولیس برود",
+      "url": "https://arteshesorkh.com/post/%D8%B9%D9%85%D8%B1%DB%8C-%D9%86%D9%85%DB%8C-%D8%AE%D9%88%D8%A7%D9%87%D8%AF-%D8%A7%D8%B2-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A8%D8%B1%D9%88%D8%AF",
+      "source": "ارتش سرخ"
+    },
+    {
+      "title": "پرسپولیس - نوراللهی؛ مذاکره برای نیم‌فصل یا فصل بعد",
+      "url": "https://arteshesorkh.com/post/%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3---%D9%86%D9%88%D8%B1%D8%A7%D9%84%D9%84%D9%87%DB%8C%D8%9B-%D9%85%D8%B0%D8%A7%DA%A9%D8%B1%D9%87-%D8%A8%D8%B1%D8%A7%DB%8C-%D9%86%DB%8C%D9%85-%D9%81%D8%B5%D9%84-%DB%8C%D8%A7-%D9%81%D8%B5%D9%84-%D8%A8%D8%B9%D8%AF",
+      "source": "ارتش سرخ"
+    },
+    {
+      "title": "پرسپولیس در انتظار ویزای سگوندو رودریگز",
+      "url": "https://arteshesorkh.com/post/%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1-%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1-%D9%88%DB%8C%D8%B2%D8%A7%DB%8C-%D8%B3%DA%AF%D9%88%D9%86%D8%AF%D9%88-%D8%B1%D9%88%D8%AF%D8%B1%DB%8C%DA%AF%D8%B2",
+      "source": "ارتش سرخ"
+    },
+    {
+      "title": "تردید پرسپولیس در جذب پدیده خیبر",
+      "url": "https://arteshesorkh.com/post/%D8%AA%D8%B1%D8%AF%DB%8C%D8%AF-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%AF%D8%B1-%D8%AC%D8%B0%D8%A8-%D9%BE%D8%AF%DB%8C%D8%AF%D9%87-%D8%AE%DB%8C%D8%A8%D8%B1",
+      "source": "ارتش سرخ"
+    },
+    {
+      "title": "اولین پرسپولیسی در جزیره کیش",
+      "url": "https://arteshesorkh.com/post/%D8%A7%D9%88%D9%84%DB%8C%D9%86-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3%DB%8C-%D8%AF%D8%B1-%D8%AC%D8%B2%DB%8C%D8%B1%D9%87-%DA%A9%DB%8C%D8%B4",
+      "source": "ارتش سرخ"
+    },
+    {
+      "title": "رأفت: پرسپولیس از فرسایش رقبا سود برد",
+      "url": "https://arteshesorkh.com/post/%D8%B1%D8%A3%D9%81%D8%AA--%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D8%A7%D8%B2-%D9%81%D8%B1%D8%B3%D8%A7%DB%8C%D8%B4-%D8%B1%D9%82%D8%A8%D8%A7-%D8%B3%D9%88%D8%AF-%D8%A8%D8%B1%D8%AF",
+      "source": "ارتش سرخ"
+    },
+    {
+      "title": "انتظاری: نمایش پرسپولیس مقابل چادرملو عالی بود",
+      "url": "https://arteshesorkh.com/post/%D8%A7%D9%86%D8%AA%D8%B8%D8%A7%D8%B1%DB%8C--%D9%86%D9%85%D8%A7%DB%8C%D8%B4-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%DA%86%D8%A7%D8%AF%D8%B1%D9%85%D9%84%D9%88-%D8%B9%D8%A7%D9%84%DB%8C-%D8%A8%D9%88%D8%AF",
+      "source": "ارتش سرخ"
+    },
+    {
+      "title": "حلالی: خوشحالم پرسپولیس محمودی را دارد",
+      "url": "https://arteshesorkh.com/post/%D8%AD%D9%84%D8%A7%D9%84%DB%8C--%D8%AE%D9%88%D8%B4%D8%AD%D8%A7%D9%84%D9%85-%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3-%D9%85%D8%AD%D9%85%D9%88%D8%AF%DB%8C-%D8%B1%D8%A7-%D8%AF%D8%A7%D8%B1%D8%AF",
+      "source": "ارتش سرخ"
+    },
+    {
+      "title": "هفته شانزدهم: گل‌گهر - پرسپولیس",
+      "url": "https://arteshesorkh.com/post/%D9%87%D9%81%D8%AA%D9%87-%D8%B4%D8%A7%D9%86%D8%B2%D8%AF%D9%87%D9%85--%DA%AF%D9%84-%DA%AF%D9%87%D8%B1---%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
+      "source": "ارتش سرخ"
+    },
+    {
+      "title": "هفته پانزدهم: پرسپولیس - سپاهان",
+      "url": "https://arteshesorkh.com/post/%D9%87%D9%81%D8%AA%D9%87-%D9%BE%D8%A7%D9%86%D8%B2%D8%AF%D9%87%D9%85--%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3---%D8%B3%D9%BE%D8%A7%D9%87%D8%A7%D9%86",
+      "source": "ارتش سرخ"
+    },
+    {
+      "title": "هفته چهاردهم: آلومینیوم - پرسپولیس",
+      "url": "https://arteshesorkh.com/post/%D9%87%D9%81%D8%AA%D9%87-%DA%86%D9%87%D8%A7%D8%B1%D8%AF%D9%87%D9%85--%D8%A2%D9%84%D9%88%D9%85%DB%8C%D9%86%DB%8C%D9%88%D9%85---%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3",
+      "source": "ارتش سرخ"
+    },
+    {
+      "title": "هفته سیزدهم: پرسپولیس - پیکان",
+      "url": "https://arteshesorkh.com/post/%D9%87%D9%81%D8%AA%D9%87-%D8%B3%DB%8C%D8%B2%D8%AF%D9%87%D9%85--%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3---%D9%BE%DB%8C%DA%A9%D8%A7%D9%86",
+      "source": "ارتش سرخ"
+    },
+    {
+      "title": "هفته دوازدهم: پرسپولیس - فجرسپاسی",
+      "url": "https://arteshesorkh.com/post/%D9%87%D9%81%D8%AA%D9%87-%D8%AF%D9%88%D8%A7%D8%B2%D8%AF%D9%87%D9%85--%D9%BE%D8%B1%D8%B3%D9%BE%D9%88%D9%84%DB%8C%D8%B3---%D9%81%D8%AC%D8%B1%D8%B3%D9%BE%D8%A7%D8%B3%DB%8C",
+      "source": "ارتش سرخ"
     },
     {
       "title": "برگزاری تمرین پرسپولیس در تبریز",
